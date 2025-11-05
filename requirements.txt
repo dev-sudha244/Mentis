@@ -1,0 +1,4 @@
+composio-crewai
+crewai
+streamlit
+PyPDF2
